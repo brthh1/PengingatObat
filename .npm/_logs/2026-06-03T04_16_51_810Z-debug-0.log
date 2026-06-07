@@ -1,0 +1,18 @@
+0 verbose cli /usr/local/nvm/versions/node/v24.16.0/bin/node /usr/local/nvm/versions/node/v24.16.0/bin/npm
+1 info using npm@11.15.0
+2 info using node@v24.16.0
+3 silly config load:file:/usr/local/nvm/versions/node/v24.16.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/g123230227/praktcc/frontend/.npmrc
+5 silly config load:file:/home/g123230227/.npmrc
+6 silly config load:file:/usr/local/nvm/versions/node/v24.16.0/etc/npmrc
+7 verbose title npm run build
+8 verbose argv "run" "build"
+9 verbose logfile logs-max:10 dir:/home/g123230227/.npm/_logs/2026-06-03T04_16_51_810Z-
+10 verbose logfile /home/g123230227/.npm/_logs/2026-06-03T04_16_51_810Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd /home/g123230227/praktcc/frontend
+13 verbose os Linux 6.6.137+
+14 verbose node v24.16.0
+15 verbose npm  v11.15.0
+16 verbose exit 0
+17 info ok
